@@ -1,0 +1,45 @@
+.icone-personalizado {
+    color: rgb(6, 194, 0);
+    margin: 20px;
+    font-size: 55px;          /* tamanho diferente */
+}
+
+.icone-personalizado1 {
+    color: rgb(197, 201, 0);
+    margin: 20px;
+    font-size: 90px;         /* tamanho diferente */
+}
+
+.icone-personalizado2 {
+    color: rgb(20, 1, 192);
+    margin: 20px;
+    font-size: 120px;         /* tamanho diferente */
+}
+
+body {
+    background-color: #f8f9fa;
+}
+
+.icon-row {
+    background: rgb(255, 255, 255);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    padding: 2rem 1.5rem;
+}
+
+.icon-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.description {
+    max-width: 420px;
+    text-align: left;
+}
+
+.description h4 {
+    font-weight: 600;
+}
